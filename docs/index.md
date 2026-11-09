@@ -48,6 +48,12 @@ If you'd like to share your query with the community, feel free to share it via 
 | Date | Time | Registration | Guest Speaker |
 | ---- | ---- | ------------ | ------------- |
 | November 24 , 2026 | 6pm - 7:30pm | [Registration](https://www.meetup.com/kql-cafe/events/316360509/?slug=kql-cafe&eventId=314953010) | [Benjamin Zulliger](https://www.linkedin.com/in/benjamin-zulliger/) |
+| January 26, 2027 | 6pm - 7:30 pm | [Registration](TBA) | [TBA]() |
+| February 23, 2027 | 6pm - 7:30 pm | [Registration](TBA) | [TBA]() |
+| March 30, 2027 | 6pm - 7:30 pm | [Registration](TBA) | [TBA]() |
+| April 20, 2027 | 6pm - 7:30 pm | [Registration](TBA) | [TBA]() |
+| May 25, 2027 | 6pm - 7:30 pm | [Registration](TBA) | [TBA]() |
+| June 29, 2027 | 6pm - 7:30 pm | [Registration](TBA) | [TBA]() |
 
 
 > We start at 6pm Amsterdam/Zurich CET
