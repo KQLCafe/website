@@ -5,9 +5,13 @@ repo_url: https://github.com/KQLCafe/website
 
 # Left hand Navigation menu
 nav:
-  #- KQL Cafe: 'kqlcafe.md'
-  #- Shownotes: 'shownotes.md'
-  #- KustoCon 'KustoCon.md'
+  - Home: index.md
+  - Learn KQL: Learn KQL/LearnKQL.md
+  - KustoCon:
+      - 2024: KustoCon/KustoCon 2024.md
+      - 2025: KustoCon/KustoCon 2025.md
+      - 2026: KustoCon/KustoCon 2026.md
+  - Code of Conduct: Code of Cnoduct.md
 
        
 
